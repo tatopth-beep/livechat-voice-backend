@@ -1,0 +1,14 @@
+{
+  "name": "livechat-voice",
+  "version": "5.1.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "firebase:emulators": "firebase emulators:start",
+    "firebase:deploy": "firebase deploy"
+  },
+  "dependencies": {
+    "tiktok-live-connector": "^2.4.0"
+  }
+}
+
